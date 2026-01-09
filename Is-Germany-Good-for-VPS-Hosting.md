@@ -1,4 +1,3 @@
-Welcome to the publish wiki!
 <h1>Is Germany Good for VPS Hosting? The 2026 Definitive Guide to Performance and Privacy!</h1>
 <p>&nbsp;</p>
 <div class="modal-body">
